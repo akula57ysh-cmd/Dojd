@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "lessrain",
+  "version": "${version}",
+  "name": "Less Rain Particles",
+  "description": "Reduces rain particles and rain rendering to increase FPS.",
+  "license": "MIT",
+  "environment": "client",
+  "mixins": [
+    "lessrain.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21"
+  }
+}
